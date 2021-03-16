@@ -1,3 +1,4 @@
 = Welcome to the brickpi3 wiki!
 
-General documentation of the http://www.aplu.ch/classdoc/dexter/brickpi3.BrickPi3-class.html[BrickPi3 class]
+* General documentation of the http://www.aplu.ch/classdoc/dexter/brickpi3.BrickPi3-class.html[BrickPi3 class]
+* General documentation of the http://docs.ev3dev.org/en/ev3dev-stretch/index.html[ev3dev documentation]
