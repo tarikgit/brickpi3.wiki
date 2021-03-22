@@ -2,6 +2,8 @@
 
 * General documentation of the http://www.aplu.ch/classdoc/dexter/brickpi3.BrickPi3-class.html[BrickPi3 class]
 * General documentation of the http://docs.ev3dev.org/en/ev3dev-stretch/index.html[ev3dev documentation]
+* General documentation of the https://git.rwth-aachen.de/mindstorms/ev3-toolbox-matlab[ev3-toolbox-matlab] project
+
 
 This is a collection of Python codes designed to control a BrickPi3 robot. Using ssh you can easily run, control your robot's motors and read sensor values. You can connect to your BrickPi3 by typing 
 
