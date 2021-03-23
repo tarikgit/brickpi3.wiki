@@ -14,6 +14,13 @@ ssh pi@brickpi
 
 https://www.math.net/[Mathematics formulas] that learners can use during the coding process.
 
+=== Small projects that can be used in the classroom
+
+TBC
+
+=== Challenges
+
+TBC
 == Sources
 
 * General documentation of the http://www.aplu.ch/classdoc/dexter/brickpi3.BrickPi3-class.html[BrickPi3 class]
