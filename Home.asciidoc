@@ -8,6 +8,9 @@ This is a collection of Python codes designed to control a BrickPi3 robot. Using
 ssh pi@brickpi 
 ---- 
 
+== 
+
+https://www.math.net/[Mathematics formulas that learners can use during the coding process.]
 
 == Sources
 
