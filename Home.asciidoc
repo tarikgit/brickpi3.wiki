@@ -3,12 +3,14 @@
 
 This is a collection of Python codes designed to control a BrickPi3 robot. Using ssh you can easily run, control your robot's motors and read sensor values. You can connect to your BrickPi3 by typing 
 
+== Setting up the BrickPi
+
 [source,bash]
 ----
 ssh pi@brickpi 
 ---- 
 
-== Applied Mathematics
+== Applied Mathematics in the classroom
 
 https://www.math.net/[Mathematics formulas] that learners can use during the coding process.
 
