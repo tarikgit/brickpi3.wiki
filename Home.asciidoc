@@ -10,7 +10,7 @@ ssh pi@brickpi
 
 == 
 
-https://www.math.net/[Mathematics formulas that learners can use during the coding process.]
+https://www.math.net/[Mathematics formulas] that learners can use during the coding process.
 
 == Sources
 
