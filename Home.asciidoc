@@ -14,7 +14,7 @@ ssh pi@brickpi
 
 The following https://www.stem.org.uk/system/files/elibrary-resources/legacy_files_migrated/39098-EV3_Student%2BWorksheets.pdf[classroom activities] have to be adapted to the BrickPi.
 
-Further https://www.stem.org.uk/system/files/elibrary-resources/legacy_files_migrated/39097-Sample_EV3.pdf[instructions and building instructions], which is required to attach other sensors on your BrickPi robot. 
+Further https://www.stem.org.uk/system/files/elibrary-resources/legacy_files_migrated/39097-Sample_EV3.pdf[building instructions], which is required to attach other sensors on your BrickPi robot. 
 
 == Applied Mathematics in the classroom
 
