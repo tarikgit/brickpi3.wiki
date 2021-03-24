@@ -10,6 +10,10 @@ This is a collection of Python codes designed to control a BrickPi3 robot. Using
 ssh pi@brickpi 
 ---- 
 
+== Get to know your robot
+
+The following https://www.stem.org.uk/system/files/elibrary-resources/legacy_files_migrated/39098-EV3_Student%2BWorksheets.pdf[classroom activities] have to be adapted to the BrickPi.
+
 == Applied Mathematics in the classroom
 
 https://www.math.net/[Mathematics formulas] that learners can use during the coding process.
