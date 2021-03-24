@@ -16,6 +16,8 @@ The following https://www.stem.org.uk/system/files/elibrary-resources/legacy_fil
 
 Further https://www.stem.org.uk/system/files/elibrary-resources/legacy_files_migrated/39097-Sample_EV3.pdf[building instructions], which is required to attach other sensors on your BrickPi robot. 
 
+https://www.stem.org.uk/system/files/elibrary-resources/legacy_files_migrated/39099-RileyRover_BI.pdf[RileyRover building instructions] that can be adapted to the BrickPi.
+
 == Applied Mathematics in the classroom
 
 https://www.math.net/[Mathematics formulas] that learners can use during the coding process.
