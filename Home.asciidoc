@@ -41,3 +41,5 @@ https://www.electronic-shop.lu/product/166029[BBC micro:bit :Move mini]
 * General documentation of the http://docs.ev3dev.org/en/ev3dev-stretch/index.html[ev3dev documentation]
 * General documentation of the https://git.rwth-aachen.de/mindstorms/ev3-toolbox-matlab[ev3-toolbox-matlab] project
 * https://robotics.nasa.gov/[Robotics Alliance Project (NASA)]
+* https://frc.ri.cmu.edu/[Field Robotics Center (Carnegie Mellon University)]
+* https://www.jpl.nasa.gov/[Jet Propulsion Laboratory (JPL)]
